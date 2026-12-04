@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T13:41:35.758Z",
+  "updatedAt": "2026-12-04T03:22:10.616Z",
   "items": [
     {
       "award": "Critics Choice Documentary Awards",
@@ -257,6 +257,36 @@
       "slug": "national-board-of-review-awards"
     },
     {
+      "award": "AFI Awards",
+      "status": "Anúncio dos Vencedores",
+      "statusKey": "vencedores",
+      "date": "03/12/2026",
+      "dateISO": "2026-12-03",
+      "timestamp": 1796256000000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/SsYPKLI.png",
+      "newsUrl": "https://www.termometrooscar.com/cinema-eacute-tudo-isso---blog/com-a-odisseia-eu-sou-o-rocky-obsessao-o-afi-awards-2026-divulga-a-lista-com-os-10-melhores-filmes-do-ano",
+      "pageUrl": "",
+      "newsImageUrl": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/obsession-inde-navarrette_orig.jpg",
+      "newsTitle": "Com \"A Odisseia\", \"Eu Sou o Rocky\", \"Obsessão\"... O AFI Awards 2026 divulga a lista com os 10 melhores filmes do ano!",
+      "slug": "afi-awards"
+    },
+    {
+      "award": "Kansas City Film Critics Circle Awards",
+      "status": "Anúncio dos Indicados",
+      "statusKey": "indicados",
+      "date": "03/12/2026",
+      "dateISO": "2026-12-03",
+      "timestamp": 1796256000000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/Vlse6YN.png",
+      "newsUrl": "https://www.termometrooscar.com/cinema-eacute-tudo-isso---blog/a-odisseia-e-o-lider-de-indicacoes-e-tom-cruise-e-indicado-por-digger-no-kansas-city-film-critics-circle-awards-2026",
+      "pageUrl": "",
+      "newsImageUrl": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/64fd0a1a83ba8a8821790a299fc807a3_orig.jpg",
+      "newsTitle": "\"A Odisseia\" é o líder de indicações, e Tom Cruise é indicado por \"Digger\" no Kansas City Film Critics Circle Awards 2026!",
+      "slug": "kansas-city-film-critics-circle-awards"
+    },
+    {
       "award": "Critics Choice Movie Awards",
       "status": "Anúncio dos Indicados",
       "statusKey": "indicados",
@@ -300,6 +330,21 @@
       "newsImageUrl": "",
       "newsTitle": "",
       "slug": "michigan-movie-critics-guild-awards"
+    },
+    {
+      "award": "Kansas City Film Critics Circle Awards",
+      "status": "Anúncio dos Vencedores",
+      "statusKey": "vencedores",
+      "date": "06/12/2026",
+      "dateISO": "2026-12-06",
+      "timestamp": 1796515200000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/Vlse6YN.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "kansas-city-film-critics-circle-awards"
     },
     {
       "award": "Los Angeles Film Critics Association Awards",
@@ -1503,21 +1548,6 @@
     },
     {
       "award": "AFI Awards",
-      "status": "Anúncio dos Vencedores",
-      "statusKey": "vencedores",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/SsYPKLI.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "afi-awards"
-    },
-    {
-      "award": "AFI Awards",
       "status": "Anúncio dos Indicados",
       "statusKey": "indicados",
       "date": "",
@@ -1950,36 +1980,6 @@
       "newsImageUrl": "",
       "newsTitle": "",
       "slug": "iowa-film-critics-association-awards"
-    },
-    {
-      "award": "Kansas City Film Critics Circle Awards",
-      "status": "Anúncio dos Vencedores",
-      "statusKey": "vencedores",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/Vlse6YN.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "kansas-city-film-critics-circle-awards"
-    },
-    {
-      "award": "Kansas City Film Critics Circle Awards",
-      "status": "Anúncio dos Indicados",
-      "statusKey": "indicados",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/Vlse6YN.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "kansas-city-film-critics-circle-awards"
     },
     {
       "award": "Las Vegas Film Critics Society Awards",
@@ -2478,7 +2478,7 @@
     }
   ],
   "lastLinkByAward": {
-    "afi-awards": "",
+    "afi-awards": "2026-12-04T03:22:10.616Z",
     "alliance-of-women-film-journalists-eda-awards": "",
     "ace-eddie-awards": "",
     "african-american-film-critics-association-awards": "",
@@ -2516,7 +2516,7 @@
     "independent-spirit-awards": "2026-12-03T02:15:13.115Z",
     "indiana-film-journalists-association-awards": "",
     "iowa-film-critics-association-awards": "",
-    "kansas-city-film-critics-circle-awards": "",
+    "kansas-city-film-critics-circle-awards": "2026-12-04T03:22:10.616Z",
     "las-vegas-film-critics-society-awards": "",
     "london-film-critics-circle-awards": "",
     "los-angeles-film-critics-association-awards": "",
