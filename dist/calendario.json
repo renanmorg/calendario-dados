@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:23:12.252Z",
+  "updatedAt": "2026-12-07T04:06:45.764Z",
   "items": [
     {
       "award": "Critics Choice Documentary Awards",
@@ -1547,6 +1547,21 @@
       "slug": "oscar"
     },
     {
+      "award": "Washington DC Area Film Critics Association Awards",
+      "status": "Anúncio dos Indicados",
+      "statusKey": "indicados",
+      "date": "06/12/2027",
+      "dateISO": "2027-12-06",
+      "timestamp": 1828051200000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/P5fRdl9.png",
+      "newsUrl": "https://www.termometrooscar.com/cinema-eacute-tudo-isso---blog/a-odisseia-e-devoradores-de-estrelas-lideram-o-washington-dc-area-film-critics-awards-2026-ryan-gosling-e-sandra-huller-sao-indicados",
+      "pageUrl": "",
+      "newsImageUrl": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/hcg2-agxiaawmrn_orig.jpg",
+      "newsTitle": "\"A Odisseia\" e \"Devoradores de Estrelas\" lideram o Washington DC Area Film Critics Awards 2026! Ryan Gosling e Sandra Huller são indicados!",
+      "slug": "washington-dc-area-film-critics-association-awards"
+    },
+    {
       "award": "AFI Awards",
       "status": "Anúncio dos Indicados",
       "statusKey": "indicados",
@@ -2448,21 +2463,6 @@
     },
     {
       "award": "Washington DC Area Film Critics Association Awards",
-      "status": "Anúncio dos Indicados",
-      "statusKey": "indicados",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/P5fRdl9.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "washington-dc-area-film-critics-association-awards"
-    },
-    {
-      "award": "Washington DC Area Film Critics Association Awards",
       "status": "Anúncio dos Vencedores",
       "statusKey": "vencedores",
       "date": "",
@@ -2552,7 +2552,7 @@
     "utah-film-critics-association-awards": "",
     "vancouver-film-critics-circle-awards": "",
     "visual-effects-society-awards": "",
-    "washington-dc-area-film-critics-association-awards": "",
+    "washington-dc-area-film-critics-association-awards": "2026-12-07T04:06:45.764Z",
     "writers-guild-of-america-awards": "",
     "the-actor-awards": ""
   }
