@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:35:21.257Z",
+  "updatedAt": "2026-12-09T23:26:43.988Z",
   "items": [
     {
       "award": "Critics Choice Documentary Awards",
@@ -377,21 +377,6 @@
       "slug": "washington-dc-area-film-critics-association-awards"
     },
     {
-      "award": "African-American Film Critics Association Awards",
-      "status": "Anúncio dos Vencedores",
-      "statusKey": "vencedores",
-      "date": "07/12/2026",
-      "dateISO": "2026-12-07",
-      "timestamp": 1796601600000,
-      "hasDate": true,
-      "imageUrl": "https://i.imgur.com/t15DGhA.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "african-american-film-critics-association-awards"
-    },
-    {
       "award": "Globo de Ouro",
       "status": "Anúncio dos Indicados",
       "statusKey": "indicados",
@@ -420,6 +405,21 @@
       "newsImageUrl": "",
       "newsTitle": "",
       "slug": "michigan-movie-critics-guild-awards"
+    },
+    {
+      "award": "New York Film Critics Online Awards",
+      "status": "Anúncio dos Indicados",
+      "statusKey": "indicados",
+      "date": "07/12/2026",
+      "dateISO": "2026-12-07",
+      "timestamp": 1796601600000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/Ed86jrY.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "new-york-film-critics-online-awards"
     },
     {
       "award": "Seattle Film Critics Society Awards",
@@ -482,6 +482,21 @@
       "slug": "washington-dc-area-film-critics-association-awards"
     },
     {
+      "award": "African-American Film Critics Association Awards",
+      "status": "Anúncio dos Vencedores",
+      "statusKey": "vencedores",
+      "date": "09/12/2026",
+      "dateISO": "2026-12-09",
+      "timestamp": 1796774400000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/t15DGhA.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "african-american-film-critics-association-awards"
+    },
+    {
       "award": "Chicago Film Critics Association Awards",
       "status": "Anúncio dos Vencedores",
       "statusKey": "vencedores",
@@ -495,6 +510,21 @@
       "newsImageUrl": "",
       "newsTitle": "",
       "slug": "chicago-film-critics-association-awards"
+    },
+    {
+      "award": "Boston Society of Film Critics Awards",
+      "status": "Anúncio dos Vencedores",
+      "statusKey": "vencedores",
+      "date": "13/12/2026",
+      "dateISO": "2026-12-13",
+      "timestamp": 1797120000000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/IaLKAWv.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "boston-society-of-film-critics-awards"
     },
     {
       "award": "Prêmio Exclamação",
@@ -527,6 +557,21 @@
       "slug": "san-francisco-bay-area-film-critics-circle-awards"
     },
     {
+      "award": "St. Louis Film Critics Association Awards",
+      "status": "Anúncio dos Indicados",
+      "statusKey": "indicados",
+      "date": "13/12/2026",
+      "dateISO": "2026-12-13",
+      "timestamp": 1797120000000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/CUSRsk6.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "st-louis-film-critics-association-awards"
+    },
+    {
       "award": "Toronto Film Critics Association Awards",
       "status": "Anúncio dos Vencedores",
       "statusKey": "vencedores",
@@ -540,6 +585,51 @@
       "newsImageUrl": "",
       "newsTitle": "",
       "slug": "toronto-film-critics-association-awards"
+    },
+    {
+      "award": "Indiana Film Journalists Association Awards",
+      "status": "Anúncio dos Indicados",
+      "statusKey": "indicados",
+      "date": "14/12/2026",
+      "dateISO": "2026-12-14",
+      "timestamp": 1797206400000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/eoyDi1V.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "indiana-film-journalists-association-awards"
+    },
+    {
+      "award": "Las Vegas Film Critics Society Awards",
+      "status": "Anúncio dos Indicados",
+      "statusKey": "indicados",
+      "date": "14/12/2026",
+      "dateISO": "2026-12-14",
+      "timestamp": 1797206400000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/Vjl6gZw.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "las-vegas-film-critics-society-awards"
+    },
+    {
+      "award": "New York Film Critics Online Awards",
+      "status": "Anúncio dos Vencedores",
+      "statusKey": "vencedores",
+      "date": "14/12/2026",
+      "dateISO": "2026-12-14",
+      "timestamp": 1797206400000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/Ed86jrY.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "new-york-film-critics-online-awards"
     },
     {
       "award": "Seattle Film Critics Society Awards",
@@ -662,6 +752,21 @@
       "slug": "georgia-film-critics-association-awards"
     },
     {
+      "award": "Las Vegas Film Critics Society Awards",
+      "status": "Anúncio dos Vencedores",
+      "statusKey": "vencedores",
+      "date": "18/12/2026",
+      "dateISO": "2026-12-18",
+      "timestamp": 1797552000000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/Vjl6gZw.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "las-vegas-film-critics-society-awards"
+    },
+    {
       "award": "London Film Critics Circle Awards",
       "status": "Anúncio dos Indicados",
       "statusKey": "indicados",
@@ -705,6 +810,51 @@
       "newsImageUrl": "",
       "newsTitle": "",
       "slug": "philadelphia-film-critics-circle-awards"
+    },
+    {
+      "award": "Phoenix Critics Circle Awards",
+      "status": "Anúncio dos Vencedores",
+      "statusKey": "vencedores",
+      "date": "19/12/2026",
+      "dateISO": "2026-12-19",
+      "timestamp": 1797638400000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/g94KeF7.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "phoenix-critics-circle-awards"
+    },
+    {
+      "award": "St. Louis Film Critics Association Awards",
+      "status": "Anúncio dos Vencedores",
+      "statusKey": "vencedores",
+      "date": "20/12/2026",
+      "dateISO": "2026-12-20",
+      "timestamp": 1797724800000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/CUSRsk6.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "st-louis-film-critics-association-awards"
+    },
+    {
+      "award": "Indiana Film Journalists Association Awards",
+      "status": "Anúncio dos Vencedores",
+      "statusKey": "vencedores",
+      "date": "21/12/2026",
+      "dateISO": "2026-12-21",
+      "timestamp": 1797811200000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/eoyDi1V.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "indiana-film-journalists-association-awards"
     },
     {
       "award": "Make-Up Artists and Hair Stylist Guild Awards",
@@ -840,6 +990,21 @@
       "newsImageUrl": "",
       "newsTitle": "",
       "slug": "bafta"
+    },
+    {
+      "award": "Columbus Film Critics Association Awards",
+      "status": "Anúncio dos Vencedores",
+      "statusKey": "vencedores",
+      "date": "07/01/2027",
+      "dateISO": "2027-01-07",
+      "timestamp": 1799280000000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/08Ax3JK.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "columbus-film-critics-association-awards"
     },
     {
       "award": "Directors Guild of America Awards",
@@ -1713,21 +1878,6 @@
     },
     {
       "award": "Boston Society of Film Critics Awards",
-      "status": "Anúncio dos Vencedores",
-      "statusKey": "vencedores",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/IaLKAWv.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "boston-society-of-film-critics-awards"
-    },
-    {
-      "award": "Boston Society of Film Critics Awards",
       "status": "Anúncio dos Indicados",
       "statusKey": "indicados",
       "date": "",
@@ -1775,21 +1925,6 @@
       "award": "Columbus Film Critics Association Awards",
       "status": "Anúncio dos Indicados",
       "statusKey": "indicados",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/08Ax3JK.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "columbus-film-critics-association-awards"
-    },
-    {
-      "award": "Columbus Film Critics Association Awards",
-      "status": "Anúncio dos Vencedores",
-      "statusKey": "vencedores",
       "date": "",
       "dateISO": "",
       "timestamp": 0,
@@ -1952,36 +2087,6 @@
       "slug": "houston-film-critics-society-awards"
     },
     {
-      "award": "Indiana Film Journalists Association Awards",
-      "status": "Anúncio dos Indicados",
-      "statusKey": "indicados",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/eoyDi1V.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "indiana-film-journalists-association-awards"
-    },
-    {
-      "award": "Indiana Film Journalists Association Awards",
-      "status": "Anúncio dos Vencedores",
-      "statusKey": "vencedores",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/eoyDi1V.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "indiana-film-journalists-association-awards"
-    },
-    {
       "award": "Iowa Film Critics Association Awards",
       "status": "Anúncio dos Vencedores",
       "statusKey": "vencedores",
@@ -2010,36 +2115,6 @@
       "newsImageUrl": "",
       "newsTitle": "",
       "slug": "iowa-film-critics-association-awards"
-    },
-    {
-      "award": "Las Vegas Film Critics Society Awards",
-      "status": "Anúncio dos Indicados",
-      "statusKey": "indicados",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/Vjl6gZw.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "las-vegas-film-critics-society-awards"
-    },
-    {
-      "award": "Las Vegas Film Critics Society Awards",
-      "status": "Anúncio dos Vencedores",
-      "statusKey": "vencedores",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/Vjl6gZw.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "las-vegas-film-critics-society-awards"
     },
     {
       "award": "Los Angeles Film Critics Association Awards",
@@ -2147,36 +2222,6 @@
       "slug": "new-york-film-critics-circle-awards"
     },
     {
-      "award": "New York Film Critics Online Awards",
-      "status": "Anúncio dos Indicados",
-      "statusKey": "indicados",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/Ed86jrY.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "new-york-film-critics-online-awards"
-    },
-    {
-      "award": "New York Film Critics Online Awards",
-      "status": "Anúncio dos Vencedores",
-      "statusKey": "vencedores",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/Ed86jrY.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "new-york-film-critics-online-awards"
-    },
-    {
       "award": "North Texas Film Critics Association Awards",
       "status": "Anúncio dos Indicados",
       "statusKey": "indicados",
@@ -2255,21 +2300,6 @@
       "award": "Phoenix Critics Circle Awards",
       "status": "Anúncio dos Indicados",
       "statusKey": "indicados",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/g94KeF7.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "phoenix-critics-circle-awards"
-    },
-    {
-      "award": "Phoenix Critics Circle Awards",
-      "status": "Anúncio dos Vencedores",
-      "statusKey": "vencedores",
       "date": "",
       "dateISO": "",
       "timestamp": 0,
@@ -2370,36 +2400,6 @@
       "newsImageUrl": "",
       "newsTitle": "",
       "slug": "southeastern-film-critics-association-awards"
-    },
-    {
-      "award": "St. Louis Film Critics Association Awards",
-      "status": "Anúncio dos Indicados",
-      "statusKey": "indicados",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/CUSRsk6.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "st-louis-film-critics-association-awards"
-    },
-    {
-      "award": "St. Louis Film Critics Association Awards",
-      "status": "Anúncio dos Vencedores",
-      "statusKey": "vencedores",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/CUSRsk6.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "st-louis-film-critics-association-awards"
     },
     {
       "award": "Toronto Film Critics Association Awards",
