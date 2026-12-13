@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:09:35.429Z",
+  "updatedAt": "2026-12-13T21:20:26.800Z",
   "items": [
     {
       "award": "Critics Choice Documentary Awards",
@@ -527,21 +527,6 @@
       "slug": "boston-society-of-film-critics-awards"
     },
     {
-      "award": "Prêmio Exclamação",
-      "status": "Início da votação aberta de nomeação",
-      "statusKey": "outro",
-      "date": "13/12/2026",
-      "dateISO": "2026-12-13",
-      "timestamp": 1797120000000,
-      "hasDate": true,
-      "imageUrl": "https://i.imgur.com/pKC2eGl.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "premio-exclamacao"
-    },
-    {
       "award": "San Francisco Bay Area Film Critics Circle Awards",
       "status": "Anúncio dos Vencedores",
       "statusKey": "vencedores",
@@ -630,6 +615,21 @@
       "newsImageUrl": "",
       "newsTitle": "",
       "slug": "new-york-film-critics-online-awards"
+    },
+    {
+      "award": "Prêmio Exclamação",
+      "status": "Início da votação aberta de nomeação",
+      "statusKey": "outro",
+      "date": "14/12/2026",
+      "dateISO": "2026-12-14",
+      "timestamp": 1797206400000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/pKC2eGl.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "premio-exclamacao"
     },
     {
       "award": "Seattle Film Critics Society Awards",
