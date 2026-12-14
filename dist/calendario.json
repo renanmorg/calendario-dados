@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:29:14.825Z",
+  "updatedAt": "2026-12-14T00:33:35.374Z",
   "items": [
     {
       "award": "Critics Choice Documentary Awards",
@@ -542,6 +542,21 @@
       "slug": "austin-film-critics-association-awards"
     },
     {
+      "award": "San Diego Film Critics Society Awards",
+      "status": "Anúncio dos Indicados",
+      "statusKey": "indicados",
+      "date": "12/12/2026",
+      "dateISO": "2026-12-12",
+      "timestamp": 1797033600000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/bQIvzjr.png",
+      "newsUrl": "https://www.termometrooscar.com/cinema-eacute-tudo-isso---blog/eu-sou-o-rocky-e-a-odisseia-lideram-o-san-diego-film-critics-society-awards-2026",
+      "pageUrl": "",
+      "newsImageUrl": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/hyybmzgxsaalaeq_orig.jpg",
+      "newsTitle": "\"Eu Sou o Rocky\" e \"A Odisseia\" lideram o San Diego Film Critics Society Awards 2026!",
+      "slug": "san-diego-film-critics-society-awards"
+    },
+    {
       "award": "Boston Society of Film Critics Awards",
       "status": "Anúncio dos Vencedores",
       "statusKey": "vencedores",
@@ -692,6 +707,21 @@
       "slug": "oscar"
     },
     {
+      "award": "San Diego Film Critics Society Awards",
+      "status": "Anúncio dos Vencedores",
+      "statusKey": "vencedores",
+      "date": "15/12/2026",
+      "dateISO": "2026-12-15",
+      "timestamp": 1797292800000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/bQIvzjr.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "san-diego-film-critics-society-awards"
+    },
+    {
       "award": "Artios Awards (Casting Society)",
       "status": "Anúncio dos Indicados",
       "statusKey": "indicados",
@@ -750,6 +780,21 @@
       "newsImageUrl": "",
       "newsTitle": "",
       "slug": "the-society-of-composers-and-lyricists-awards"
+    },
+    {
+      "award": "Austin Film Critics Association Awards",
+      "status": "Anúncio dos Vencedores",
+      "statusKey": "vencedores",
+      "date": "17/12/2026",
+      "dateISO": "2026-12-17",
+      "timestamp": 1797465600000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/9yE122I.png",
+      "newsUrl": "",
+      "pageUrl": "",
+      "newsImageUrl": "",
+      "newsTitle": "",
+      "slug": "austin-film-critics-association-awards"
     },
     {
       "award": "Costume Designers Guild Awards",
@@ -1847,21 +1892,6 @@
       "slug": "atlanta-film-critics-circle-awards"
     },
     {
-      "award": "Austin Film Critics Association Awards",
-      "status": "Anúncio dos Vencedores",
-      "statusKey": "vencedores",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/9yE122I.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "austin-film-critics-association-awards"
-    },
-    {
       "award": "Black Film Critics Circle Awards",
       "status": "Anúncio dos Vencedores",
       "statusKey": "vencedores",
@@ -2342,36 +2372,6 @@
       "slug": "phoenix-film-critics-society-awards"
     },
     {
-      "award": "San Diego Film Critics Society Awards",
-      "status": "Anúncio dos Indicados",
-      "statusKey": "indicados",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/bQIvzjr.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "san-diego-film-critics-society-awards"
-    },
-    {
-      "award": "San Diego Film Critics Society Awards",
-      "status": "Anúncio dos Vencedores",
-      "statusKey": "vencedores",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/bQIvzjr.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "san-diego-film-critics-society-awards"
-    },
-    {
       "award": "Southeastern Film Critics Association Awards",
       "status": "Anúncio dos Vencedores",
       "statusKey": "vencedores",
@@ -2540,7 +2540,7 @@
     "premio-exclamacao": "",
     "producers-guild-of-america-awards": "2026-12-09T02:35:21.257Z",
     "sag-awards": "",
-    "san-diego-film-critics-society-awards": "",
+    "san-diego-film-critics-society-awards": "2026-12-14T00:33:35.374Z",
     "san-francisco-bay-area-film-critics-circle-awards": "2026-12-14T00:20:40.446Z",
     "satellite-awards": "",
     "seattle-film-critics-society-awards": "2026-12-09T02:30:13.976Z",
