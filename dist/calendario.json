@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:20:40.446Z",
+  "updatedAt": "2026-12-14T00:28:46.579Z",
   "items": [
     {
       "award": "Critics Choice Documentary Awards",
@@ -1757,6 +1757,21 @@
       "slug": "oscar"
     },
     {
+      "award": "Austin Film Critics Association Awards",
+      "status": "Anúncio dos Indicados",
+      "statusKey": "indicados",
+      "date": "12/12/2027",
+      "dateISO": "2027-12-12",
+      "timestamp": 1828569600000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/9yE122I.png",
+      "newsUrl": "https://www.termometrooscar.com/cinema-eacute-tudo-isso---blog/rachel-mcadams-volta-a-ser-indicada-em-melhor-atriz-por-socorro-no-austin-film-critics-awards-2026-e-a-odisseia-lidera-com-12-indicacoes",
+      "pageUrl": "",
+      "newsImageUrl": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/sh-04489-r-h-2025_orig.jpg",
+      "newsTitle": "Rachel McAdams volta a ser indicada em Melhor Atriz por \"Socorro!\" no Austin Film Critics Awards 2026, e \"A Odisseia lidera com 12 indicações!",
+      "slug": "austin-film-critics-association-awards"
+    },
+    {
       "award": "AFI Awards",
       "status": "Anúncio dos Indicados",
       "statusKey": "indicados",
@@ -1830,21 +1845,6 @@
       "newsImageUrl": "",
       "newsTitle": "",
       "slug": "atlanta-film-critics-circle-awards"
-    },
-    {
-      "award": "Austin Film Critics Association Awards",
-      "status": "Anúncio dos Indicados",
-      "statusKey": "indicados",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/9yE122I.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "austin-film-critics-association-awards"
     },
     {
       "award": "Austin Film Critics Association Awards",
@@ -2489,7 +2489,7 @@
     "astra-creative-arts-awards-hollywood-creative-alliance": "2026-12-03T02:16:42.763Z",
     "astra-film-awards-hollywood-creative-alliance": "2026-12-03T02:16:42.763Z",
     "atlanta-film-critics-circle-awards": "2026-12-03T02:15:13.115Z",
-    "austin-film-critics-association-awards": "",
+    "austin-film-critics-association-awards": "2026-12-14T00:28:46.579Z",
     "bafta": "",
     "black-film-critics-circle-awards": "",
     "boston-society-of-film-critics-awards": "",
