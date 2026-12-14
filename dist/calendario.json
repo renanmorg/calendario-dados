@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:20:26.800Z",
+  "updatedAt": "2026-12-14T00:20:40.446Z",
   "items": [
     {
       "award": "Critics Choice Documentary Awards",
@@ -510,6 +510,21 @@
       "newsImageUrl": "",
       "newsTitle": "",
       "slug": "chicago-film-critics-association-awards"
+    },
+    {
+      "award": "San Francisco Bay Area Film Critics Circle Awards",
+      "status": "Anúncio dos Indicados",
+      "statusKey": "indicados",
+      "date": "11/12/2026",
+      "dateISO": "2026-12-11",
+      "timestamp": 1796947200000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/X4fsAIK.png",
+      "newsUrl": "https://www.termometrooscar.com/cinema-eacute-tudo-isso---blog/a-odisseia-e-a-bola-preta-lideram-as-indicacoes-do-san-francisco-bay-area-film-critics-circle-awards-2026",
+      "pageUrl": "",
+      "newsImageUrl": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/hyy56oqxmaaovsg_orig.jpg",
+      "newsTitle": "\"A Odisseia\" e \"A Bola Preta\" lideram as indicações do San Francisco Bay Area Film Critics Circle Awards 2026!",
+      "slug": "san-francisco-bay-area-film-critics-circle-awards"
     },
     {
       "award": "Boston Society of Film Critics Awards",
@@ -2357,21 +2372,6 @@
       "slug": "san-diego-film-critics-society-awards"
     },
     {
-      "award": "San Francisco Bay Area Film Critics Circle Awards",
-      "status": "Anúncio dos Indicados",
-      "statusKey": "indicados",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/X4fsAIK.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "san-francisco-bay-area-film-critics-circle-awards"
-    },
-    {
       "award": "Southeastern Film Critics Association Awards",
       "status": "Anúncio dos Vencedores",
       "statusKey": "vencedores",
@@ -2541,7 +2541,7 @@
     "producers-guild-of-america-awards": "2026-12-09T02:35:21.257Z",
     "sag-awards": "",
     "san-diego-film-critics-society-awards": "",
-    "san-francisco-bay-area-film-critics-circle-awards": "",
+    "san-francisco-bay-area-film-critics-circle-awards": "2026-12-14T00:20:40.446Z",
     "satellite-awards": "",
     "seattle-film-critics-society-awards": "2026-12-09T02:30:13.976Z",
     "southeastern-film-critics-association-awards": "",
