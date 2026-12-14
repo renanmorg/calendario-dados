@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:28:46.579Z",
+  "updatedAt": "2026-12-14T00:29:14.825Z",
   "items": [
     {
       "award": "Critics Choice Documentary Awards",
@@ -525,6 +525,21 @@
       "newsImageUrl": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/hyy56oqxmaaovsg_orig.jpg",
       "newsTitle": "\"A Odisseia\" e \"A Bola Preta\" lideram as indicações do San Francisco Bay Area Film Critics Circle Awards 2026!",
       "slug": "san-francisco-bay-area-film-critics-circle-awards"
+    },
+    {
+      "award": "Austin Film Critics Association Awards",
+      "status": "Anúncio dos Indicados",
+      "statusKey": "indicados",
+      "date": "12/12/2026",
+      "dateISO": "2026-12-12",
+      "timestamp": 1797033600000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/9yE122I.png",
+      "newsUrl": "https://www.termometrooscar.com/cinema-eacute-tudo-isso---blog/rachel-mcadams-volta-a-ser-indicada-em-melhor-atriz-por-socorro-no-austin-film-critics-awards-2026-e-a-odisseia-lidera-com-12-indicacoes",
+      "pageUrl": "",
+      "newsImageUrl": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/sh-04489-r-h-2025_orig.jpg",
+      "newsTitle": "Rachel McAdams volta a ser indicada em Melhor Atriz por \"Socorro!\" no Austin Film Critics Awards 2026, e \"A Odisseia lidera com 12 indicações!",
+      "slug": "austin-film-critics-association-awards"
     },
     {
       "award": "Boston Society of Film Critics Awards",
@@ -1755,21 +1770,6 @@
       "newsImageUrl": "",
       "newsTitle": "",
       "slug": "oscar"
-    },
-    {
-      "award": "Austin Film Critics Association Awards",
-      "status": "Anúncio dos Indicados",
-      "statusKey": "indicados",
-      "date": "12/12/2027",
-      "dateISO": "2027-12-12",
-      "timestamp": 1828569600000,
-      "hasDate": true,
-      "imageUrl": "https://i.imgur.com/9yE122I.png",
-      "newsUrl": "https://www.termometrooscar.com/cinema-eacute-tudo-isso---blog/rachel-mcadams-volta-a-ser-indicada-em-melhor-atriz-por-socorro-no-austin-film-critics-awards-2026-e-a-odisseia-lidera-com-12-indicacoes",
-      "pageUrl": "",
-      "newsImageUrl": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/sh-04489-r-h-2025_orig.jpg",
-      "newsTitle": "Rachel McAdams volta a ser indicada em Melhor Atriz por \"Socorro!\" no Austin Film Critics Awards 2026, e \"A Odisseia lidera com 12 indicações!",
-      "slug": "austin-film-critics-association-awards"
     },
     {
       "award": "AFI Awards",
