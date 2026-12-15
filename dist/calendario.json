@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:43:30.055Z",
+  "updatedAt": "2026-12-15T19:24:59.114Z",
   "items": [
     {
       "award": "Critics Choice Documentary Awards",
@@ -615,6 +615,21 @@
       "newsImageUrl": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/b1876dce-6e53-4448-ac3c-f18440f3_orig.jpg",
       "newsTitle": "\"Tudo Pode Ser Visto\" vence o Toronto Film Critics Association Awards 2026, com Amanda Seyfried vencendo em Atuação Coadjuvante!",
       "slug": "toronto-film-critics-association-awards"
+    },
+    {
+      "award": "Alliance of Women Film Journalists EDA Awards",
+      "status": "Anúncio dos Indicados",
+      "statusKey": "indicados",
+      "date": "14/12/2026",
+      "dateISO": "2026-12-14",
+      "timestamp": 1797206400000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/QTJKBX3.png",
+      "newsUrl": "https://www.termometrooscar.com/cinema-eacute-tudo-isso---blog/sandra-huller-e-indicada-por-3-filmes-diferentes-no-eda-awards-2026-a-premiacao-da-alianca-das-mulheres-jornalistas-de-cinema-a-odisseia-lidera-a-premiacao",
+      "pageUrl": "",
+      "newsImageUrl": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/3545503sanda-rhulelelr_orig.jpg",
+      "newsTitle": "Sandra Huller é indicada por 3 filmes diferentes no EDA Awards 2026, a premiação da Aliança das Mulheres Jornalistas de Cinema! \"A Odisseia\" lidera a premiação!",
+      "slug": "alliance-of-women-film-journalists-eda-awards"
     },
     {
       "award": "Indiana Film Journalists Association Awards",
@@ -1848,21 +1863,6 @@
     },
     {
       "award": "Alliance of Women Film Journalists EDA Awards",
-      "status": "Anúncio dos Indicados",
-      "statusKey": "indicados",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/QTJKBX3.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "alliance-of-women-film-journalists-eda-awards"
-    },
-    {
-      "award": "Alliance of Women Film Journalists EDA Awards",
       "status": "Anúncio dos Vencedores",
       "statusKey": "vencedores",
       "date": "",
@@ -2479,7 +2479,7 @@
   ],
   "lastLinkByAward": {
     "afi-awards": "2026-12-04T03:22:10.616Z",
-    "alliance-of-women-film-journalists-eda-awards": "",
+    "alliance-of-women-film-journalists-eda-awards": "2026-12-15T19:24:59.114Z",
     "ace-eddie-awards": "",
     "african-american-film-critics-association-awards": "2026-12-10T02:27:16.477Z",
     "american-society-of-cinematographers-awards": "",
