@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:29:29.543Z",
+  "updatedAt": "2026-12-17T01:43:24.895Z",
   "items": [
     {
       "award": "Critics Choice Documentary Awards",
@@ -565,10 +565,10 @@
       "timestamp": 1797120000000,
       "hasDate": true,
       "imageUrl": "https://i.imgur.com/IaLKAWv.png",
-      "newsUrl": "",
+      "newsUrl": "https://www.termometrooscar.com/cinema-eacute-tudo-isso---blog/boston-society-of-film-critics-awards-2026-premia-tudo-pode-ser-visto-como-melhor-filme-do-ano",
       "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
+      "newsImageUrl": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/hyjcgl4xsaaiqsg_orig.jpg",
+      "newsTitle": "Boston Society of Film Critics Awards 2026 premia \"Tudo Pode Ser Visto\" como Melhor Filme do ano!",
       "slug": "boston-society-of-film-critics-awards"
     },
     {
@@ -720,6 +720,21 @@
       "newsImageUrl": "",
       "newsTitle": "",
       "slug": "oscar"
+    },
+    {
+      "award": "Phoenix Critics Circle Awards",
+      "status": "Anúncio dos Indicados",
+      "statusKey": "indicados",
+      "date": "15/12/2026",
+      "dateISO": "2026-12-15",
+      "timestamp": 1797292800000,
+      "hasDate": true,
+      "imageUrl": "https://i.imgur.com/g94KeF7.png",
+      "newsUrl": "https://www.termometrooscar.com/cinema-eacute-tudo-isso---blog/a-odisseia-lidera-o-phoenix-critic-circle-awards-2026-emily-blunt-volta-a-ser-indicada-em-atriz-por-dia-d",
+      "pageUrl": "",
+      "newsImageUrl": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/images-discosueu-day_orig.jpg",
+      "newsTitle": "\"A Odisseia\" lidera o Phoenix Critic Circle Awards 2026! Emily Blunt volta a ser indicada em Atriz por \"Dia D\"!",
+      "slug": "phoenix-critics-circle-awards"
     },
     {
       "award": "San Diego Film Critics Society Awards",
@@ -2342,21 +2357,6 @@
       "slug": "philadelphia-film-critics-circle-awards"
     },
     {
-      "award": "Phoenix Critics Circle Awards",
-      "status": "Anúncio dos Indicados",
-      "statusKey": "indicados",
-      "date": "",
-      "dateISO": "",
-      "timestamp": 0,
-      "hasDate": false,
-      "imageUrl": "https://i.imgur.com/g94KeF7.png",
-      "newsUrl": "",
-      "pageUrl": "",
-      "newsImageUrl": "",
-      "newsTitle": "",
-      "slug": "phoenix-critics-circle-awards"
-    },
-    {
       "award": "Phoenix Film Critics Society Awards",
       "status": "Anúncio dos Indicados",
       "statusKey": "indicados",
@@ -2492,7 +2492,7 @@
     "austin-film-critics-association-awards": "2026-12-14T00:28:46.579Z",
     "bafta": "",
     "black-film-critics-circle-awards": "",
-    "boston-society-of-film-critics-awards": "",
+    "boston-society-of-film-critics-awards": "2026-12-17T01:43:24.895Z",
     "chicago-film-critics-association-awards": "2026-12-14T00:39:03.526Z",
     "chicago-independent-film-critics-circle-awards": "",
     "cinema-audio-society-awards": "",
@@ -2535,7 +2535,7 @@
     "online-film-critics-society-awards": "",
     "oscar": "",
     "philadelphia-film-critics-circle-awards": "",
-    "phoenix-critics-circle-awards": "",
+    "phoenix-critics-circle-awards": "2026-12-17T01:43:24.895Z",
     "phoenix-film-critics-society-awards": "",
     "premio-exclamacao": "",
     "producers-guild-of-america-awards": "2026-12-09T02:35:21.257Z",
